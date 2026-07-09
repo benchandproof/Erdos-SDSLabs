@@ -23,6 +23,7 @@ So **Problem 1 ("Minimum Value")** is in [`001-minimum-value/`](001-minimum-valu
 | # | Problem | Topic | Folder | Video |
 |---|---------|-------|--------|-------|
 | 1 | Minimum Value | Number theory, parity | [`001-minimum-value/`](001-minimum-value/) | *Episode 1 — coming soon* |
+| 2 | Equation | Algebra, number theory | [`002-equation/`](002-equation/) | *Episode 2 — coming soon* |
 
 *(New rows are added as episodes are released.)*
 
@@ -34,7 +35,7 @@ Each folder is self-contained — everything you need to understand and verify t
 |------|-----------|
 | `README.md` | The problem statement + quick links to everything else in the folder |
 | `SOLUTION.md` | The full written proof, step by step — the video in text form |
-| `solve.py` | Runnable code: brute-force verification for small cases + the closed-form answer |
+| `solve.py` / `solve.cpp` | Runnable code that verifies the answer — Python or C++ depending on the problem |
 | `assets/` | Images, diagrams, or extra files used in the video (only when needed) |
 
 To verify a solution yourself:
@@ -44,7 +45,12 @@ cd 001-minimum-value
 python solve.py
 ```
 
-(No dependencies — plain Python 3.)
+```bash
+cd 002-equation
+g++ -O2 -std=c++17 solve.cpp -o solve && ./solve
+```
+
+(Python solutions need no dependencies; C++ solutions need a C++17 compiler.)
 
 ## ⚠️ Spoiler policy
 
