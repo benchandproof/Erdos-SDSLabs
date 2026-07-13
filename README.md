@@ -24,6 +24,8 @@ So **Problem 1 ("Minimum Value")** is in [`001-minimum-value/`](001-minimum-valu
 |---|---------|-------|--------|-------|
 | 1 | Minimum Value | Number theory, parity | [`001-minimum-value/`](001-minimum-value/) | *Episode 1 — coming soon* |
 | 2 | Equation | Algebra, number theory | [`002-equation/`](002-equation/) | *Episode 2 — coming soon* |
+| 3 | Largest Number | Number theory, Pell's equation | [`003-largest-number/`](003-largest-number/) | *Episode 3 — coming soon* |
+| 4 | Palindromes | Number theory, number bases | [`004-palindromes/`](004-palindromes/) | *Episode 4 — coming soon* |
 
 *(New rows are added as episodes are released.)*
 
